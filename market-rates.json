@@ -7,7 +7,7 @@
   "channel": "Branch",
   "userType": "PhysicalPerson",
   "queryAmountGel": 1000,
-  "fetchedAt": "2026-11-30T01:19:42.024823Z",
+  "fetchedAt": "2026-11-30T23:42:39.006375Z",
   "source": {
     "name": "Банковская витрина НБГ",
     "url": "https://nbg.gov.ge/en/currency-rates",
@@ -38,8 +38,8 @@
     {
       "id": "2",
       "bank": "Credo Bank",
-      "buy": 2.586,
-      "sell": 2.6,
+      "buy": 2.585,
+      "sell": 2.599,
       "sourceUpdatedAt": null
     },
     {
@@ -50,17 +50,17 @@
       "sourceUpdatedAt": null
     },
     {
-      "id": "16",
-      "bank": "Is Bank",
-      "buy": 2.576,
-      "sell": 2.656,
-      "sourceUpdatedAt": null
-    },
-    {
       "id": "10",
       "bank": "Basisbank",
       "buy": 2.575,
       "sell": 2.602,
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "16",
+      "bank": "Is Bank",
+      "buy": 2.574,
+      "sell": 2.654,
       "sourceUpdatedAt": null
     },
     {
@@ -73,29 +73,22 @@
     {
       "id": "9",
       "bank": "Bank of Georgia",
-      "buy": 2.559,
-      "sell": 2.623,
+      "buy": 2.558,
+      "sell": 2.622,
       "sourceUpdatedAt": null
     },
     {
       "id": "3",
       "bank": "Pasha Bank Georgia",
-      "buy": 2.559,
-      "sell": 2.623,
+      "buy": 2.558,
+      "sell": 2.622,
       "sourceUpdatedAt": null
     },
     {
       "id": "11",
       "bank": "TBC Bank",
-      "buy": 2.545,
-      "sell": 2.635,
-      "sourceUpdatedAt": null
-    },
-    {
-      "id": "7",
-      "bank": "Procredit bank",
-      "buy": 2.541,
-      "sell": 2.641,
+      "buy": 2.544,
+      "sell": 2.634,
       "sourceUpdatedAt": null
     },
     {
@@ -103,6 +96,13 @@
       "bank": "Liberty Bank",
       "buy": 2.54,
       "sell": 2.64,
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "7",
+      "bank": "Procredit bank",
+      "buy": 2.54,
+      "sell": 2.641,
       "sourceUpdatedAt": null
     }
   ],
