@@ -7,7 +7,7 @@
   "channel": "Branch",
   "userType": "PhysicalPerson",
   "queryAmountGel": 1000,
-  "fetchedAt": "2026-12-06T13:28:04.350696Z",
+  "fetchedAt": "2026-12-06T21:29:53.177030Z",
   "source": {
     "name": "Банковская витрина НБГ",
     "url": "https://nbg.gov.ge/en/currency-rates",
@@ -73,8 +73,8 @@
     {
       "id": "11",
       "bank": "TBC Bank",
-      "buy": 2.764,
-      "sell": 2.841,
+      "buy": 2.761,
+      "sell": 2.838,
       "sourceUpdatedAt": null
     },
     {
