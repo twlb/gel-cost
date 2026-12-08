@@ -7,7 +7,7 @@
   "channel": "Branch",
   "userType": "PhysicalPerson",
   "queryAmountGel": 1000,
-  "fetchedAt": "2026-12-07T02:53:23.406951Z",
+  "fetchedAt": "2026-12-08T03:11:10.359200Z",
   "source": {
     "name": "Банковская витрина НБГ",
     "url": "https://nbg.gov.ge/en/currency-rates",
@@ -15,17 +15,17 @@
   },
   "offers": [
     {
-      "id": "7721",
-      "bank": "Hash Bank",
-      "buy": 2.589,
-      "sell": 2.592,
+      "id": "6",
+      "bank": "Silk Bank",
+      "buy": 2.59,
+      "sell": 2.593,
       "sourceUpdatedAt": null
     },
     {
-      "id": "6",
-      "bank": "Silk Bank",
-      "buy": 2.588,
-      "sell": 2.593,
+      "id": "7721",
+      "bank": "Hash Bank",
+      "buy": 2.5885,
+      "sell": 2.592,
       "sourceUpdatedAt": null
     },
     {
@@ -99,17 +99,17 @@
       "sourceUpdatedAt": null
     },
     {
-      "id": "12",
-      "bank": "Liberty Bank",
-      "buy": 2.54,
-      "sell": 2.64,
-      "sourceUpdatedAt": null
-    },
-    {
       "id": "7",
       "bank": "Procredit bank",
       "buy": 2.54,
       "sell": 2.641,
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "12",
+      "bank": "Liberty Bank",
+      "buy": 2.53,
+      "sell": 2.64,
       "sourceUpdatedAt": null
     }
   ],
