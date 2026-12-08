@@ -117,5 +117,7 @@
     "minimumBanks": 3,
     "rejectedCount": 1,
     "officialReferenceChecked": true
-  }
+  },
+  "refreshFailed": true,
+  "lastAttemptAt": "2026-12-08T14:22:30.201926Z"
 }
