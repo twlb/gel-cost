@@ -7,7 +7,7 @@
   "channel": "Branch",
   "userType": "PhysicalPerson",
   "queryAmountGel": 1000,
-  "fetchedAt": "2026-12-08T14:22:30.201926Z",
+  "fetchedAt": "2026-12-09T00:58:35.629727Z",
   "source": {
     "name": "Банковская витрина НБГ",
     "url": "https://nbg.gov.ge/en/currency-rates",
@@ -78,15 +78,15 @@
       "sourceUpdatedAt": null
     },
     {
-      "id": "3",
-      "bank": "Pasha Bank Georgia",
-      "buy": 2.558,
-      "sell": 2.622,
+      "id": "9",
+      "bank": "Bank of Georgia",
+      "buy": 2.557,
+      "sell": 2.621,
       "sourceUpdatedAt": null
     },
     {
-      "id": "9",
-      "bank": "Bank of Georgia",
+      "id": "3",
+      "bank": "Pasha Bank Georgia",
       "buy": 2.557,
       "sell": 2.621,
       "sourceUpdatedAt": null
