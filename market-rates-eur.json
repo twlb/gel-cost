@@ -7,7 +7,7 @@
   "channel": "Branch",
   "userType": "PhysicalPerson",
   "queryAmountGel": 1000,
-  "fetchedAt": "2026-12-08T03:11:10.359200Z",
+  "fetchedAt": "2026-12-09T12:45:02.198851Z",
   "source": {
     "name": "Банковская витрина НБГ",
     "url": "https://nbg.gov.ge/en/currency-rates",
@@ -17,8 +17,15 @@
     {
       "id": "7721",
       "bank": "Hash Bank",
-      "buy": 2.808,
+      "buy": 2.81,
       "sell": 2.82,
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "2",
+      "bank": "Credo Bank",
+      "buy": 2.807,
+      "sell": 2.831,
       "sourceUpdatedAt": null
     },
     {
@@ -31,22 +38,22 @@
     {
       "id": "6",
       "bank": "Silk Bank",
-      "buy": 2.799,
-      "sell": 2.829,
+      "buy": 2.802,
+      "sell": 2.822,
       "sourceUpdatedAt": null
     },
     {
-      "id": "2",
-      "bank": "Credo Bank",
+      "id": "16",
+      "bank": "Is Bank",
       "buy": 2.781,
-      "sell": 2.854,
+      "sell": 2.895,
       "sourceUpdatedAt": null
     },
     {
       "id": "4",
       "bank": "Halyk Bank Georgia",
       "buy": 2.78,
-      "sell": 2.85,
+      "sell": 2.86,
       "sourceUpdatedAt": null
     },
     {
@@ -66,15 +73,15 @@
     {
       "id": "11",
       "bank": "TBC Bank",
-      "buy": 2.773,
+      "buy": 2.774,
       "sell": 2.851,
       "sourceUpdatedAt": null
     },
     {
-      "id": "16",
-      "bank": "Is Bank",
-      "buy": 2.771,
-      "sell": 2.885,
+      "id": "10",
+      "bank": "Basisbank",
+      "buy": 2.7653,
+      "sell": 2.8496,
       "sourceUpdatedAt": null
     },
     {
@@ -85,17 +92,10 @@
       "sourceUpdatedAt": null
     },
     {
-      "id": "10",
-      "bank": "Basisbank",
-      "buy": 2.7591,
-      "sell": 2.8661,
-      "sourceUpdatedAt": null
-    },
-    {
       "id": "12",
       "bank": "Liberty Bank",
-      "buy": 2.753,
-      "sell": 2.869,
+      "buy": 2.754,
+      "sell": 2.87,
       "sourceUpdatedAt": null
     },
     {
@@ -108,16 +108,14 @@
     {
       "id": "3",
       "bank": "Pasha Bank Georgia",
-      "buy": 2.6956,
-      "sell": 2.934,
+      "buy": 2.7068,
+      "sell": 2.9198,
       "sourceUpdatedAt": null
     }
   ],
   "quality": {
     "minimumBanks": 3,
-    "rejectedCount": 1,
-    "officialReferenceChecked": true
-  },
-  "refreshFailed": true,
-  "lastAttemptAt": "2026-12-09T00:58:35.629727Z"
+    "rejectedCount": 2,
+    "officialReferenceChecked": false
+  }
 }

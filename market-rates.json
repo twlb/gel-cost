@@ -7,7 +7,7 @@
   "channel": "Branch",
   "userType": "PhysicalPerson",
   "queryAmountGel": 1000,
-  "fetchedAt": "2026-12-09T00:58:35.629727Z",
+  "fetchedAt": "2026-12-09T12:45:02.198851Z",
   "source": {
     "name": "Банковская витрина НБГ",
     "url": "https://nbg.gov.ge/en/currency-rates",
@@ -15,17 +15,17 @@
   },
   "offers": [
     {
-      "id": "7721",
-      "bank": "Hash Bank",
-      "buy": 2.588,
-      "sell": 2.591,
-      "sourceUpdatedAt": null
-    },
-    {
       "id": "5",
       "bank": "Terabank",
       "buy": 2.588,
       "sell": 2.594,
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "7721",
+      "bank": "Hash Bank",
+      "buy": 2.587,
+      "sell": 2.59,
       "sourceUpdatedAt": null
     },
     {
@@ -59,8 +59,8 @@
     {
       "id": "16",
       "bank": "Is Bank",
-      "buy": 2.573,
-      "sell": 2.653,
+      "buy": 2.572,
+      "sell": 2.652,
       "sourceUpdatedAt": null
     },
     {
@@ -71,20 +71,6 @@
       "sourceUpdatedAt": null
     },
     {
-      "id": "8",
-      "bank": "Cartu Bank",
-      "buy": 2.565,
-      "sell": 2.615,
-      "sourceUpdatedAt": null
-    },
-    {
-      "id": "9",
-      "bank": "Bank of Georgia",
-      "buy": 2.557,
-      "sell": 2.621,
-      "sourceUpdatedAt": null
-    },
-    {
       "id": "3",
       "bank": "Pasha Bank Georgia",
       "buy": 2.557,
@@ -92,10 +78,24 @@
       "sourceUpdatedAt": null
     },
     {
+      "id": "9",
+      "bank": "Bank of Georgia",
+      "buy": 2.5565,
+      "sell": 2.6205,
+      "sourceUpdatedAt": null
+    },
+    {
       "id": "11",
       "bank": "TBC Bank",
-      "buy": 2.557,
-      "sell": 2.619,
+      "buy": 2.556,
+      "sell": 2.618,
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "8",
+      "bank": "Cartu Bank",
+      "buy": 2.55,
+      "sell": 2.615,
       "sourceUpdatedAt": null
     },
     {
@@ -108,8 +108,8 @@
     {
       "id": "12",
       "bank": "Liberty Bank",
-      "buy": 2.529,
-      "sell": 2.639,
+      "buy": 2.538,
+      "sell": 2.638,
       "sourceUpdatedAt": null
     }
   ],
