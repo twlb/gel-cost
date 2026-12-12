@@ -7,7 +7,7 @@
   "channel": "Branch",
   "userType": "PhysicalPerson",
   "queryAmountGel": 1000,
-  "fetchedAt": "2026-12-11T09:43:17.806651Z",
+  "fetchedAt": "2026-12-12T02:52:10.961246Z",
   "source": {
     "name": "Банковская витрина НБГ",
     "url": "https://nbg.gov.ge/en/currency-rates",
@@ -15,38 +15,31 @@
   },
   "offers": [
     {
-      "id": "2",
-      "bank": "Credo Bank",
-      "buy": 2.795,
-      "sell": 2.819,
-      "sourceUpdatedAt": null
-    },
-    {
-      "id": "6",
-      "bank": "Silk Bank",
-      "buy": 2.79,
-      "sell": 2.813,
-      "sourceUpdatedAt": null
-    },
-    {
       "id": "7722",
       "bank": "Microbank Crystal",
-      "buy": 2.789,
-      "sell": 2.794,
-      "sourceUpdatedAt": null
-    },
-    {
-      "id": "7721",
-      "bank": "Hash Bank",
-      "buy": 2.784,
-      "sell": 2.794,
+      "buy": 2.805,
+      "sell": 2.809,
       "sourceUpdatedAt": null
     },
     {
       "id": "7723",
       "bank": "Rico Express",
-      "buy": 2.7838,
-      "sell": 2.7938,
+      "buy": 2.7966,
+      "sell": 2.8066,
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "7721",
+      "bank": "Hash Bank",
+      "buy": 2.788,
+      "sell": 2.802,
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "6",
+      "bank": "Silk Bank",
+      "buy": 2.781,
+      "sell": 2.815,
       "sourceUpdatedAt": null
     },
     {
@@ -57,38 +50,17 @@
       "sourceUpdatedAt": null
     },
     {
-      "id": "13",
-      "bank": "Ziraatbank",
-      "buy": 2.78,
-      "sell": 2.87,
+      "id": "2",
+      "bank": "Credo Bank",
+      "buy": 2.762,
+      "sell": 2.836,
       "sourceUpdatedAt": null
     },
     {
       "id": "4",
       "bank": "Halyk Bank Georgia",
-      "buy": 2.77,
-      "sell": 2.84,
-      "sourceUpdatedAt": null
-    },
-    {
-      "id": "9",
-      "bank": "Bank of Georgia",
-      "buy": 2.762,
-      "sell": 2.842,
-      "sourceUpdatedAt": null
-    },
-    {
-      "id": "11",
-      "bank": "TBC Bank",
       "buy": 2.76,
-      "sell": 2.838,
-      "sourceUpdatedAt": null
-    },
-    {
-      "id": "10",
-      "bank": "Basisbank",
-      "buy": 2.7576,
-      "sell": 2.8421,
+      "sell": 2.83,
       "sourceUpdatedAt": null
     },
     {
@@ -99,31 +71,59 @@
       "sourceUpdatedAt": null
     },
     {
+      "id": "9",
+      "bank": "Bank of Georgia",
+      "buy": 2.752,
+      "sell": 2.83,
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "13",
+      "bank": "Ziraatbank",
+      "buy": 2.75,
+      "sell": 2.86,
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "11",
+      "bank": "TBC Bank",
+      "buy": 2.749,
+      "sell": 2.827,
+      "sourceUpdatedAt": null
+    },
+    {
       "id": "8",
       "bank": "Cartu Bank",
-      "buy": 2.74,
-      "sell": 2.85,
+      "buy": 2.745,
+      "sell": 2.855,
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "10",
+      "bank": "Basisbank",
+      "buy": 2.7378,
+      "sell": 2.848,
       "sourceUpdatedAt": null
     },
     {
       "id": "12",
       "bank": "Liberty Bank",
-      "buy": 2.739,
-      "sell": 2.855,
+      "buy": 2.735,
+      "sell": 2.851,
       "sourceUpdatedAt": null
     },
     {
       "id": "7",
       "bank": "Procredit bank",
-      "buy": 2.715,
-      "sell": 2.865,
+      "buy": 2.734,
+      "sell": 2.883,
       "sourceUpdatedAt": null
     },
     {
       "id": "3",
       "bank": "Pasha Bank Georgia",
-      "buy": 2.6841,
-      "sell": 2.8954,
+      "buy": 2.6807,
+      "sell": 2.9176,
       "sourceUpdatedAt": null
     }
   ],
