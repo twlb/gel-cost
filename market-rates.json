@@ -7,27 +7,13 @@
   "channel": "Branch",
   "userType": "PhysicalPerson",
   "queryAmountGel": 1000,
-  "fetchedAt": "2026-12-16T14:53:42.561380Z",
+  "fetchedAt": "2026-12-17T23:53:30.880799Z",
   "source": {
     "name": "Банковская витрина НБГ",
     "url": "https://nbg.gov.ge/en/currency-rates",
     "api": "https://tariffcompare.nbg.gov.ge/api/Exchanges/get-exchanges"
   },
   "offers": [
-    {
-      "id": "7721",
-      "bank": "Hash Bank",
-      "buy": 2.585,
-      "sell": 2.587,
-      "sourceUpdatedAt": null
-    },
-    {
-      "id": "7722",
-      "bank": "Microbank Crystal",
-      "buy": 2.585,
-      "sell": 2.592,
-      "sourceUpdatedAt": null
-    },
     {
       "id": "7723",
       "bank": "Rico Express",
@@ -43,17 +29,24 @@
       "sourceUpdatedAt": null
     },
     {
+      "id": "7721",
+      "bank": "Hash Bank",
+      "buy": 2.5845,
+      "sell": 2.587,
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "7722",
+      "bank": "Microbank Crystal",
+      "buy": 2.584,
+      "sell": 2.591,
+      "sourceUpdatedAt": null
+    },
+    {
       "id": "6",
       "bank": "Silk Bank",
       "buy": 2.584,
       "sell": 2.589,
-      "sourceUpdatedAt": null
-    },
-    {
-      "id": "2",
-      "bank": "Credo Bank",
-      "buy": 2.582,
-      "sell": 2.596,
       "sourceUpdatedAt": null
     },
     {
@@ -64,17 +57,24 @@
       "sourceUpdatedAt": null
     },
     {
+      "id": "2",
+      "bank": "Credo Bank",
+      "buy": 2.581,
+      "sell": 2.595,
+      "sourceUpdatedAt": null
+    },
+    {
       "id": "4",
       "bank": "Halyk Bank Georgia",
-      "buy": 2.578,
-      "sell": 2.598,
+      "buy": 2.577,
+      "sell": 2.597,
       "sourceUpdatedAt": null
     },
     {
       "id": "14",
       "bank": "Paysera Bank Georgia",
-      "buy": 2.574,
-      "sell": 2.6005,
+      "buy": 2.5705,
+      "sell": 2.605,
       "sourceUpdatedAt": null
     },
     {
@@ -88,7 +88,7 @@
       "id": "16",
       "bank": "Is Bank",
       "buy": 2.569,
-      "sell": 2.6495,
+      "sell": 2.649,
       "sourceUpdatedAt": null
     },
     {
@@ -99,15 +99,15 @@
       "sourceUpdatedAt": null
     },
     {
-      "id": "9",
-      "bank": "Bank of Georgia",
-      "buy": 2.554,
-      "sell": 2.618,
+      "id": "3",
+      "bank": "Pasha Bank Georgia",
+      "buy": 2.5545,
+      "sell": 2.6175,
       "sourceUpdatedAt": null
     },
     {
-      "id": "3",
-      "bank": "Pasha Bank Georgia",
+      "id": "9",
+      "bank": "Bank of Georgia",
       "buy": 2.554,
       "sell": 2.618,
       "sourceUpdatedAt": null
