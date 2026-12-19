@@ -7,7 +7,7 @@
   "channel": "Branch",
   "userType": "PhysicalPerson",
   "queryAmountGel": 1000,
-  "fetchedAt": "2026-12-19T15:54:07.449551Z",
+  "fetchedAt": "2026-12-19T19:49:41.434947Z",
   "source": {
     "name": "Банковская витрина НБГ",
     "url": "https://nbg.gov.ge/en/currency-rates",
@@ -45,8 +45,8 @@
     {
       "id": "7723",
       "bank": "Rico Express",
-      "buy": 2.7543,
-      "sell": 2.7643,
+      "buy": 2.7544,
+      "sell": 2.7644,
       "sourceUpdatedAt": null
     },
     {
