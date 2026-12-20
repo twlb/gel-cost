@@ -7,7 +7,7 @@
   "channel": "Branch",
   "userType": "PhysicalPerson",
   "queryAmountGel": 1000,
-  "fetchedAt": "2026-12-20T18:51:23.899258Z",
+  "fetchedAt": "2026-12-20T22:21:11.904877Z",
   "source": {
     "name": "Банковская витрина НБГ",
     "url": "https://nbg.gov.ge/en/currency-rates",
@@ -29,6 +29,20 @@
       "sourceUpdatedAt": null
     },
     {
+      "id": "7723",
+      "bank": "Rico Express",
+      "buy": 2.7558,
+      "sell": 2.7658,
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "14",
+      "bank": "Paysera Bank Georgia",
+      "buy": 2.7551,
+      "sell": 2.8751,
+      "sourceUpdatedAt": null
+    },
+    {
       "id": "7721",
       "bank": "Hash Bank",
       "buy": 2.755,
@@ -40,13 +54,6 @@
       "bank": "Terabank",
       "buy": 2.755,
       "sell": 2.785,
-      "sourceUpdatedAt": null
-    },
-    {
-      "id": "7723",
-      "bank": "Rico Express",
-      "buy": 2.7544,
-      "sell": 2.7644,
       "sourceUpdatedAt": null
     },
     {
@@ -68,13 +75,6 @@
       "bank": "Ziraatbank",
       "buy": 2.74,
       "sell": 2.85,
-      "sourceUpdatedAt": null
-    },
-    {
-      "id": "14",
-      "bank": "Paysera Bank Georgia",
-      "buy": 2.7375,
-      "sell": 2.82,
       "sourceUpdatedAt": null
     },
     {
