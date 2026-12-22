@@ -7,7 +7,7 @@
   "channel": "Branch",
   "userType": "PhysicalPerson",
   "queryAmountGel": 1000,
-  "fetchedAt": "2026-12-21T17:54:06.119842Z",
+  "fetchedAt": "2026-12-22T00:32:45.287351Z",
   "source": {
     "name": "Банковская витрина НБГ",
     "url": "https://nbg.gov.ge/en/currency-rates",
@@ -78,17 +78,17 @@
       "sourceUpdatedAt": null
     },
     {
-      "id": "14",
-      "bank": "Paysera Bank Georgia",
-      "buy": 2.5695,
-      "sell": 2.6025,
-      "sourceUpdatedAt": null
-    },
-    {
       "id": "16",
       "bank": "Is Bank",
       "buy": 2.569,
       "sell": 2.649,
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "14",
+      "bank": "Paysera Bank Georgia",
+      "buy": 2.5645,
+      "sell": 2.6055,
       "sourceUpdatedAt": null
     },
     {
