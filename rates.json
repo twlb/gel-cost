@@ -2,7 +2,7 @@
   "usdRub": 82.7624,
   "usdGel": 2.5843,
   "updatedAt": "2026-12-23T00:00:00Z",
-  "fetchedAt": "2026-12-23T15:46:56.766316Z",
+  "fetchedAt": "2026-12-23T20:55:31.070813Z",
   "sources": {
     "usdRub": {
       "name": "Банк России",
@@ -12,7 +12,7 @@
     "usdGel": {
       "name": "Национальный банк Грузии",
       "url": "https://services.nbg.gov.ge/Rates/Service.asmx",
-      "date": "2026-12-23T00:00:00Z"
+      "date": "2026-12-24T00:00:00Z"
     }
   }
 }

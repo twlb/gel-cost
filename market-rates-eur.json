@@ -7,13 +7,20 @@
   "channel": "Branch",
   "userType": "PhysicalPerson",
   "queryAmountGel": 1000,
-  "fetchedAt": "2026-12-23T15:46:56.843966Z",
+  "fetchedAt": "2026-12-23T20:55:31.148398Z",
   "source": {
     "name": "Банковская витрина НБГ",
     "url": "https://nbg.gov.ge/en/currency-rates",
     "api": "https://tariffcompare.nbg.gov.ge/api/Exchanges/get-exchanges"
   },
   "offers": [
+    {
+      "id": "7722",
+      "bank": "Microbank Crystal",
+      "buy": 2.758,
+      "sell": 2.7625,
+      "sourceUpdatedAt": null
+    },
     {
       "id": "7724",
       "bank": "Microbank MBC",
@@ -22,17 +29,10 @@
       "sourceUpdatedAt": null
     },
     {
-      "id": "7722",
-      "bank": "Microbank Crystal",
-      "buy": 2.756,
-      "sell": 2.7605,
-      "sourceUpdatedAt": null
-    },
-    {
       "id": "7723",
       "bank": "Rico Express",
-      "buy": 2.7537,
-      "sell": 2.7637,
+      "buy": 2.7561,
+      "sell": 2.7661,
       "sourceUpdatedAt": null
     },
     {
@@ -57,17 +57,17 @@
       "sourceUpdatedAt": null
     },
     {
-      "id": "14",
-      "bank": "Paysera Bank Georgia",
-      "buy": 2.744,
-      "sell": 2.772,
-      "sourceUpdatedAt": null
-    },
-    {
       "id": "13",
       "bank": "Ziraatbank",
       "buy": 2.74,
       "sell": 2.85,
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "14",
+      "bank": "Paysera Bank Georgia",
+      "buy": 2.7395,
+      "sell": 2.7795,
       "sourceUpdatedAt": null
     },
     {
@@ -94,15 +94,15 @@
     {
       "id": "9",
       "bank": "Bank of Georgia",
-      "buy": 2.719,
-      "sell": 2.797,
+      "buy": 2.721,
+      "sell": 2.799,
       "sourceUpdatedAt": null
     },
     {
       "id": "11",
       "bank": "TBC Bank",
-      "buy": 2.717,
-      "sell": 2.793,
+      "buy": 2.718,
+      "sell": 2.795,
       "sourceUpdatedAt": null
     },
     {
