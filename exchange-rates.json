@@ -5,7 +5,7 @@
   "nominal": 1,
   "channel": "Cash",
   "side": "buy",
-  "fetchedAt": "2026-12-25T01:19:21.406414Z",
+  "fetchedAt": "2026-12-25T08:07:09.274702Z",
   "offers": [
     {
       "id": "mjc",
@@ -13,7 +13,7 @@
       "sell": 2.588,
       "nominal": 1,
       "sourceNominal": 1,
-      "checkedAt": "2026-12-25T01:19:21.406414Z",
+      "checkedAt": "2026-12-25T08:07:09.274702Z",
       "sourceUpdatedAt": null
     },
     {
@@ -22,16 +22,16 @@
       "sell": 2.588,
       "nominal": 1,
       "sourceNominal": 1,
-      "checkedAt": "2026-12-25T01:19:21.406414Z",
+      "checkedAt": "2026-12-25T08:07:09.274702Z",
       "sourceUpdatedAt": null
     },
     {
       "id": "inteli",
-      "buy": 2.583,
-      "sell": 2.586,
+      "buy": 2.584,
+      "sell": 2.587,
       "nominal": 1,
       "sourceNominal": 1,
-      "checkedAt": "2026-12-25T01:19:21.406414Z",
+      "checkedAt": "2026-12-25T08:07:09.274702Z",
       "sourceUpdatedAt": null
     }
   ],
