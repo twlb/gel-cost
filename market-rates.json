@@ -7,7 +7,7 @@
   "channel": "Branch",
   "userType": "PhysicalPerson",
   "queryAmountGel": 1000,
-  "fetchedAt": "2026-12-25T08:06:44.941638Z",
+  "fetchedAt": "2026-12-25T20:52:59.333734Z",
   "source": {
     "name": "Банковская витрина НБГ",
     "url": "https://nbg.gov.ge/en/currency-rates",
@@ -46,7 +46,7 @@
       "id": "7722",
       "bank": "Microbank Crystal",
       "buy": 2.582,
-      "sell": 2.588,
+      "sell": 2.589,
       "sourceUpdatedAt": null
     },
     {
@@ -71,22 +71,15 @@
       "sourceUpdatedAt": null
     },
     {
-      "id": "4",
-      "bank": "Halyk Bank Georgia",
-      "buy": 2.575,
-      "sell": 2.6,
-      "sourceUpdatedAt": null
-    },
-    {
-      "id": "14",
-      "bank": "Paysera Bank Georgia",
-      "buy": 2.5735,
-      "sell": 2.6,
-      "sourceUpdatedAt": null
-    },
-    {
       "id": "10",
       "bank": "Basisbank",
+      "buy": 2.57,
+      "sell": 2.6,
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "4",
+      "bank": "Halyk Bank Georgia",
       "buy": 2.57,
       "sell": 2.6,
       "sourceUpdatedAt": null
@@ -99,10 +92,24 @@
       "sourceUpdatedAt": null
     },
     {
+      "id": "14",
+      "bank": "Paysera Bank Georgia",
+      "buy": 2.567,
+      "sell": 2.6035,
+      "sourceUpdatedAt": null
+    },
+    {
       "id": "8",
       "bank": "Cartu Bank",
       "buy": 2.555,
       "sell": 2.615,
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "11",
+      "bank": "TBC Bank",
+      "buy": 2.554,
+      "sell": 2.616,
       "sourceUpdatedAt": null
     },
     {
@@ -120,13 +127,6 @@
       "sourceUpdatedAt": null
     },
     {
-      "id": "11",
-      "bank": "TBC Bank",
-      "buy": 2.553,
-      "sell": 2.615,
-      "sourceUpdatedAt": null
-    },
-    {
       "id": "12",
       "bank": "Liberty Bank",
       "buy": 2.537,
@@ -136,8 +136,8 @@
     {
       "id": "7",
       "bank": "Procredit bank",
-      "buy": 2.535,
-      "sell": 2.636,
+      "buy": 2.536,
+      "sell": 2.637,
       "sourceUpdatedAt": null
     }
   ],
