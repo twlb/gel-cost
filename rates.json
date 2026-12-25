@@ -1,13 +1,13 @@
 {
-  "usdRub": 82.3316,
+  "usdRub": 82.0458,
   "usdGel": 2.5849,
-  "updatedAt": "2026-12-24T00:00:00Z",
-  "fetchedAt": "2026-12-24T20:52:09.873986Z",
+  "updatedAt": "2026-12-25T00:00:00Z",
+  "fetchedAt": "2026-12-25T01:18:36.134676Z",
   "sources": {
     "usdRub": {
       "name": "Банк России",
       "url": "https://www.cbr.ru/scripts/XML_daily.asp",
-      "date": "2026-12-24T00:00:00Z"
+      "date": "2026-12-25T00:00:00Z"
     },
     "usdGel": {
       "name": "Национальный банк Грузии",
