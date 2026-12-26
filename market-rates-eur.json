@@ -7,7 +7,7 @@
   "channel": "Branch",
   "userType": "PhysicalPerson",
   "queryAmountGel": 1000,
-  "fetchedAt": "2026-12-25T20:52:59.333734Z",
+  "fetchedAt": "2026-12-26T07:15:49.735478Z",
   "source": {
     "name": "Банковская витрина НБГ",
     "url": "https://nbg.gov.ge/en/currency-rates",
@@ -43,6 +43,13 @@
       "sourceUpdatedAt": null
     },
     {
+      "id": "2",
+      "bank": "Credo Bank",
+      "buy": 2.761,
+      "sell": 2.785,
+      "sourceUpdatedAt": null
+    },
+    {
       "id": "6",
       "bank": "Silk Bank",
       "buy": 2.755,
@@ -59,8 +66,8 @@
     {
       "id": "14",
       "bank": "Paysera Bank Georgia",
-      "buy": 2.746,
-      "sell": 2.7925,
+      "buy": 2.7475,
+      "sell": 2.7965,
       "sourceUpdatedAt": null
     },
     {
@@ -75,13 +82,6 @@
       "bank": "Ziraatbank",
       "buy": 2.74,
       "sell": 2.85,
-      "sourceUpdatedAt": null
-    },
-    {
-      "id": "2",
-      "bank": "Credo Bank",
-      "buy": 2.736,
-      "sell": 2.807,
       "sourceUpdatedAt": null
     },
     {
@@ -145,7 +145,5 @@
     "minimumBanks": 3,
     "rejectedCount": 0,
     "officialReferenceChecked": true
-  },
-  "refreshFailed": true,
-  "lastAttemptAt": "2026-12-26T01:09:55.639573Z"
+  }
 }
