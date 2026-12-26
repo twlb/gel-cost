@@ -7,7 +7,7 @@
   "channel": "Branch",
   "userType": "PhysicalPerson",
   "queryAmountGel": 1000,
-  "fetchedAt": "2026-12-26T14:13:53.138230Z",
+  "fetchedAt": "2026-12-26T18:52:06.192968Z",
   "source": {
     "name": "Банковская витрина НБГ",
     "url": "https://nbg.gov.ge/en/currency-rates",
@@ -43,13 +43,6 @@
       "sourceUpdatedAt": null
     },
     {
-      "id": "2",
-      "bank": "Credo Bank",
-      "buy": 2.761,
-      "sell": 2.785,
-      "sourceUpdatedAt": null
-    },
-    {
       "id": "6",
       "bank": "Silk Bank",
       "buy": 2.755,
@@ -82,6 +75,13 @@
       "bank": "Ziraatbank",
       "buy": 2.74,
       "sell": 2.85,
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "2",
+      "bank": "Credo Bank",
+      "buy": 2.734,
+      "sell": 2.813,
       "sourceUpdatedAt": null
     },
     {
