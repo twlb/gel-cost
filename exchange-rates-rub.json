@@ -5,33 +5,33 @@
   "nominal": 1,
   "channel": "Cash",
   "side": "buy",
-  "fetchedAt": "2026-12-28T06:52:19.723829Z",
+  "fetchedAt": "2026-12-28T17:47:09.913823Z",
   "offers": [
     {
       "id": "mjc",
-      "buy": 0.0299,
-      "sell": 0.0301,
+      "buy": 0.0297,
+      "sell": 0.0299,
       "nominal": 1,
       "sourceNominal": 1,
-      "checkedAt": "2026-12-28T06:52:19.723829Z",
+      "checkedAt": "2026-12-28T17:47:09.913823Z",
       "sourceUpdatedAt": null
     },
     {
       "id": "rico",
-      "buy": 0.0296,
-      "sell": 0.0302,
+      "buy": 0.029,
+      "sell": 0.03,
       "nominal": 1,
       "sourceNominal": 100,
-      "checkedAt": "2026-12-28T06:52:19.723829Z",
+      "checkedAt": "2026-12-28T17:47:09.913823Z",
       "sourceUpdatedAt": null
     },
     {
       "id": "inteli",
-      "buy": 0.03,
+      "buy": 0.029,
       "sell": 0.03,
       "nominal": 1,
       "sourceNominal": 1,
-      "checkedAt": "2026-12-28T06:52:19.723829Z",
+      "checkedAt": "2026-12-28T17:47:09.913823Z",
       "sourceUpdatedAt": null
     }
   ],
