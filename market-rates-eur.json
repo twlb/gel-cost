@@ -7,7 +7,7 @@
   "channel": "Branch",
   "userType": "PhysicalPerson",
   "queryAmountGel": 1000,
-  "fetchedAt": "2026-12-27T20:39:37.149786Z",
+  "fetchedAt": "2026-12-28T00:17:10.150328Z",
   "source": {
     "name": "Банковская витрина НБГ",
     "url": "https://nbg.gov.ge/en/currency-rates",
@@ -24,8 +24,8 @@
     {
       "id": "7723",
       "bank": "Rico Express",
-      "buy": 2.763,
-      "sell": 2.773,
+      "buy": 2.7635,
+      "sell": 2.7735,
       "sourceUpdatedAt": null
     },
     {
@@ -54,13 +54,6 @@
       "bank": "Terabank",
       "buy": 2.75,
       "sell": 2.78,
-      "sourceUpdatedAt": null
-    },
-    {
-      "id": "14",
-      "bank": "Paysera Bank Georgia",
-      "buy": 2.7475,
-      "sell": 2.827,
       "sourceUpdatedAt": null
     },
     {
@@ -101,8 +94,8 @@
     {
       "id": "11",
       "bank": "TBC Bank",
-      "buy": 2.72,
-      "sell": 2.806,
+      "buy": 2.723,
+      "sell": 2.809,
       "sourceUpdatedAt": null
     },
     {
@@ -143,7 +136,7 @@
   ],
   "quality": {
     "minimumBanks": 3,
-    "rejectedCount": 0,
+    "rejectedCount": 1,
     "officialReferenceChecked": true
   }
 }

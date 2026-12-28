@@ -7,7 +7,7 @@
   "channel": "Branch",
   "userType": "PhysicalPerson",
   "queryAmountGel": 1000,
-  "fetchedAt": "2026-12-27T01:57:32.261179Z",
+  "fetchedAt": "2026-12-28T00:17:10.150328Z",
   "source": {
     "name": "Банковская витрина НБГ",
     "url": "https://nbg.gov.ge/en/currency-rates",
@@ -19,6 +19,13 @@
       "bank": "Hash Bank",
       "buy": 2.584,
       "sell": 2.586,
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "14",
+      "bank": "Paysera Bank Georgia",
+      "buy": 2.584,
+      "sell": 2.5947,
       "sourceUpdatedAt": null
     },
     {
@@ -82,13 +89,6 @@
       "bank": "Halyk Bank Georgia",
       "buy": 2.57,
       "sell": 2.6,
-      "sourceUpdatedAt": null
-    },
-    {
-      "id": "14",
-      "bank": "Paysera Bank Georgia",
-      "buy": 2.5685,
-      "sell": 2.607,
       "sourceUpdatedAt": null
     },
     {
